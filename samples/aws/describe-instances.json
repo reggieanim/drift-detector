@@ -1,0 +1,23 @@
+{
+  "Reservations": [
+    {
+      "Instances": [
+        {
+          "InstanceId": "i-0123456789abcdef0",
+          "InstanceType": "t3.micro",
+          "ImageId": "ami-0123456789abcdef0",
+          "SubnetId": "subnet-0123456789abcdef0",
+          "KeyName": "my-key",
+          "SecurityGroups": [
+            {"GroupId": "sg-0fedcba9876543210", "GroupName": "default"},
+            {"GroupId": "sg-0123456789abcdef0", "GroupName": "web"}
+          ],
+          "Tags": [
+            {"Key": "Name", "Value": "example-web"},
+            {"Key": "Env", "Value": "dev"}
+          ]
+        }
+      ]
+    }
+  ]
+}

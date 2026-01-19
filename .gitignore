@@ -1,0 +1,11 @@
+# Build outputs
+/driftdetect
+
+# Coverage artifacts
+cover.out
+
+# Editor / OS
+.DS_Store
+
+# Backup files
+*.bak
